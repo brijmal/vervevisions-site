@@ -3,23 +3,24 @@ import Link from "next/link";
 import {
   PAY_CLOCK_APP_URL,
   PAY_CLOCK_PRODUCT_NAME,
+  PAY_CLOCK_PRODUCT_PATH,
   PAY_CLOCK_TAGLINE,
 } from "@/lib/pay-clock/constants";
 import { absoluteUrl } from "@/lib/site";
 
-const canonical = absoluteUrl("/products/msme-pay-clock");
+const canonical = absoluteUrl(PAY_CLOCK_PRODUCT_PATH);
 
 export const metadata: Metadata = {
   title: `${PAY_CLOCK_PRODUCT_NAME} | Section 43B(h) Payment Clock | Verve Visions`,
   description:
-    "MSME Pay Clock helps Accounts Payable teams and Chartered Accountants track Section 43B(h) / MSMED payment timelines. Early-access pilot from Verve Visions.",
+    "MSME Pay Clock helps Accounts Payable teams and Chartered Accountants track Section 43B(h) / MSMED payment timelines. Built by Verve Visions.",
   alternates: {
     canonical,
   },
   openGraph: {
     title: `${PAY_CLOCK_PRODUCT_NAME} | Verve Visions`,
     description:
-      "A payment timing clock for Section 43B(h) / MSMED—built for Accounts Payable and CAs. Early-access pilot.",
+      "A payment timing clock for Section 43B(h) / MSMED—built for Accounts Payable and CAs.",
     url: canonical,
     type: "website",
     siteName: "Verve Visions",
@@ -125,53 +126,34 @@ export default function MsmePayClockPage() {
         </div>
       </section>
 
-      {/* Pilot */}
+      {/* Disclaimer */}
       <section className="border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/30">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-3xl font-semibold text-zinc-900 dark:text-zinc-50">
-              Early-access pilot
+              Disclaimer
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-              MSME Pay Clock is in an early-access pilot. Features and workflows
-              may evolve as we learn from Accounts Payable teams and CAs using
-              it in real invoice cycles. Feedback from pilot users shapes what
-              we build next.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Ready to try it? Open the app on its dedicated site—or get in touch
-              if you want to discuss a pilot for your team.
+              MSME Pay Clock is a productivity and awareness tool. It does not
+              replace professional tax, legal, or accounting advice. Section 43B(h)
+              and MSMED Act obligations depend on facts specific to each business
+              and invoice. Always confirm treatment with a qualified Chartered
+              Accountant or advisor before relying on any timeline for compliance
+              or tax purposes.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Disclaimer */}
-      <section className="mx-auto max-w-6xl px-6 py-20">
-        <div className="mx-auto max-w-3xl">
-          <h2 className="text-3xl font-semibold text-zinc-900 dark:text-zinc-50">
-            Disclaimer
-          </h2>
-          <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            MSME Pay Clock is a productivity and awareness tool. It does not
-            replace professional tax, legal, or accounting advice. Section 43B(h)
-            and MSMED Act obligations depend on facts specific to each business
-            and invoice. Always confirm treatment with a qualified Chartered
-            Accountant or advisor before relying on any timeline for compliance
-            or tax purposes.
-          </p>
-        </div>
-      </section>
-
       {/* CTA */}
-      <section className="mx-auto max-w-6xl px-6 pb-20">
+      <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="rounded-2xl bg-zinc-900 px-6 py-12 text-center dark:bg-zinc-800 sm:px-10">
           <h2 className="text-2xl font-semibold text-white sm:text-3xl">
             Stay ahead of the payment clock
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-zinc-300">
-            Track Section 43B(h) / MSMED timelines for AP and advisory work—in
-            an early-access pilot from Verve Visions.
+            Track Section 43B(h) / MSMED timelines for Accounts Payable and
+            advisory work—from Verve Visions.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a

@@ -55,7 +55,7 @@ export default function Home() {
               </h2>
               <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
                 Section 43B(h) / MSMED payment timing for Accounts Payable and
-                CAs—an early-access pilot from Verve Visions.
+                CAs—from Verve Visions.
               </p>
               <Link
                 href={PAY_CLOCK_PRODUCT_PATH}
