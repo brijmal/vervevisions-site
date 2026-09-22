@@ -2,11 +2,13 @@ import Link from "next/link";
 import Image from "next/image";
 import SocialLinks from "./SocialLinks";
 import { MTH_PRODUCT_PATH } from "@/lib/mth/constants";
+import { PAY_CLOCK_PRODUCT_PATH } from "@/lib/pay-clock/constants";
 import { seoPages } from "@/lib/mth/seo-pages";
 
 const navLinks = [
   { href: "/", label: "Home" },
   { href: MTH_PRODUCT_PATH, label: "MTH" },
+  { href: PAY_CLOCK_PRODUCT_PATH, label: "Pay Clock" },
   { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
