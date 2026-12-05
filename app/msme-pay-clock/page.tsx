@@ -11,16 +11,16 @@ import { absoluteUrl } from "@/lib/site";
 const canonical = absoluteUrl(PAY_CLOCK_PRODUCT_PATH);
 
 export const metadata: Metadata = {
-  title: `${PAY_CLOCK_PRODUCT_NAME} | Section 43B(h) Payment Clock | Verve Visions`,
+  title: `${PAY_CLOCK_PRODUCT_NAME} | Section 37(2)(g) Payment Clock | Verve Visions`,
   description:
-    "MSME Pay Clock helps Accounts Payable teams and Chartered Accountants track Section 43B(h) / MSMED payment timelines. Built by Verve Visions.",
+    "MSME Pay Clock helps Accounts Payable teams and Chartered Accountants track Section 37(2)(g) (earlier 43B(h)) / MSMED payment timelines. Built by Verve Visions.",
   alternates: {
     canonical,
   },
   openGraph: {
     title: `${PAY_CLOCK_PRODUCT_NAME} | Verve Visions`,
     description:
-      "A payment timing clock for Section 43B(h) / MSMED—built for Accounts Payable and CAs.",
+      "A payment timing clock for Section 37(2)(g) (earlier 43B(h)) / MSMED—built for Accounts Payable and CAs.",
     url: canonical,
     type: "website",
     siteName: "Verve Visions",
@@ -31,12 +31,12 @@ const whoItsFor = [
   {
     title: "Accounts Payable teams",
     description:
-      "See payment clocks against MSME supplier invoices so you can prioritise payouts before 43B(h) timelines slip.",
+      "See payment clocks against MSME supplier invoices so you can prioritise payouts before 37(2)(g) timelines slip.",
   },
   {
     title: "Chartered Accountants & advisors",
     description:
-      "Help clients stay ahead of MSMED / 43B(h) exposure with a clear view of days remaining—not a spreadsheet scramble at year-end.",
+      "Help clients stay ahead of MSMED / 37(2)(g) exposure with a clear view of days remaining—not a spreadsheet scramble at year-end.",
   },
 ];
 
@@ -57,8 +57,9 @@ export default function MsmePayClockPage() {
           </p>
           <p className="mt-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
             A focused tool to track how long you have to pay MSME suppliers under
-            Section 43B(h) of the Income-tax Act and the MSMED Act payment
-            norms—so Accounts Payable and CAs can act before the clock runs out.
+            Section 37(2)(g) (earlier 43B(h)) of the Income-tax Act and the MSMED
+            Act payment norms—so Accounts Payable and CAs can act before the
+            clock runs out.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
@@ -84,13 +85,13 @@ export default function MsmePayClockPage() {
         <div className="mx-auto max-w-6xl px-6 py-20">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-3xl font-semibold text-zinc-900 dark:text-zinc-50">
-              What the 43B(h) / MSMED clock does
+              What the 37(2)(g) / MSMED clock does
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Section 43B(h) ties certain deductions for payments to micro and
-              small enterprises to timely settlement under the MSMED Act. Miss
-              the window and tax and compliance risk can follow—often discovered
-              late, when fixing it is hardest.
+              Section 37(2)(g) (earlier 43B(h)) ties certain deductions for
+              payments to micro and small enterprises to timely settlement under
+              the MSMED Act. Miss the window and tax and compliance risk can
+              follow—often discovered late, when fixing it is hardest.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
               MSME Pay Clock turns those rules into a practical countdown:
@@ -135,11 +136,11 @@ export default function MsmePayClockPage() {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
               MSME Pay Clock is a productivity and awareness tool. It does not
-              replace professional tax, legal, or accounting advice. Section 43B(h)
-              and MSMED Act obligations depend on facts specific to each business
-              and invoice. Always confirm treatment with a qualified Chartered
-              Accountant or advisor before relying on any timeline for compliance
-              or tax purposes.
+              replace professional tax, legal, or accounting advice. Section
+              37(2)(g) (earlier 43B(h)) and MSMED Act obligations depend on facts
+              specific to each business and invoice. Always confirm treatment
+              with a qualified Chartered Accountant or advisor before relying on
+              any timeline for compliance or tax purposes.
             </p>
           </div>
         </div>
@@ -152,7 +153,7 @@ export default function MsmePayClockPage() {
             Stay ahead of the payment clock
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-zinc-300">
-            Track Section 43B(h) / MSMED timelines for Accounts Payable and
+            Track Section 37(2)(g) / MSMED timelines for Accounts Payable and
             advisory work—from Verve Visions.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

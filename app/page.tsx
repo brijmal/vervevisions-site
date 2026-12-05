@@ -32,14 +32,14 @@ export default function Home() {
                 className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-zinc-200 bg-white text-sm font-semibold tracking-tight text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-50"
                 aria-hidden
               >
-                43B(h)
+                37(2)(g)
               </div>
               <h2 className="mt-5 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
                 MSME Pay Clock
               </h2>
               <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
-                Section 43B(h) / MSMED payment timing for Accounts Payable and
-                CAs—from Verve Visions.
+                Section 37(2)(g) (earlier 43B(h)) / MSMED payment timing for
+                Accounts Payable and CAs—from Verve Visions.
               </p>
               <Link
                 href={PAY_CLOCK_PRODUCT_PATH}
