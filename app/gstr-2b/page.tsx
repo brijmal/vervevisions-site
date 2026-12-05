@@ -69,7 +69,7 @@ export default function Gstr2bPage() {
           </p>
           <p className="mt-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
             Books vs GSTR-2B matching — exact, fuzzy, and missing — with ITC at
-            risk before you file GSTR-3B. Not a practising CA and not a filing
+            risk before you file GSTR-3B. A matching aid for CAs, not a filing
             tool.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
@@ -156,7 +156,7 @@ export default function Gstr2bPage() {
             <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
               Matching aid only. Confirm on gst.gov.in and have a practising
               Chartered Accountant review before claiming ITC or filing GSTR-3B.
-              GSTR-2B Reconciler is not a practising CA and not a filing tool.
+              GSTR-2B Reconciler is a matching aid for CAs, not a filing tool.
             </p>
           </div>
         </div>
