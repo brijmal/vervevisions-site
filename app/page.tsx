@@ -1,5 +1,6 @@
 import Link from "next/link";
 import MTHLogo from "@/app/components/mth/MTHLogo";
+import { GSTR_2B_PRODUCT_PATH } from "@/lib/gstr-2b/constants";
 import { MTH_PRODUCT_PATH } from "@/lib/mth/constants";
 import { PAY_CLOCK_PRODUCT_PATH } from "@/lib/pay-clock/constants";
 
@@ -19,30 +20,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Products */}
+      {/* Products — lead with Pay Clock and GSTR-2B */}
       <section className="border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/30">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <p className="text-center text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
             Our products
           </p>
           <ul className="mx-auto mt-10 grid max-w-4xl gap-10 sm:grid-cols-2">
-            <li>
-              <MTHLogo size={72} />
-              <h2 className="mt-5 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
-                Main Theek Hoon
-              </h2>
-              <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
-                A simple daily check-in app for seniors and people living alone.
-                Privacy-first, no GPS tracking—peace of mind for you and your
-                family.
-              </p>
-              <Link
-                href={MTH_PRODUCT_PATH}
-                className="mt-4 inline-block text-sm font-semibold text-zinc-900 underline-offset-4 hover:underline dark:text-zinc-50"
-              >
-                Learn about MTH →
-              </Link>
-            </li>
             <li>
               <div
                 className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-zinc-200 bg-white text-sm font-semibold tracking-tight text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-50"
@@ -62,6 +46,55 @@ export default function Home() {
                 className="mt-4 inline-block text-sm font-semibold text-zinc-900 underline-offset-4 hover:underline dark:text-zinc-50"
               >
                 Learn about Pay Clock →
+              </Link>
+            </li>
+            <li>
+              <div
+                className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-zinc-200 bg-white text-sm font-semibold tracking-tight text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-50"
+                aria-hidden
+              >
+                GSTR-2B
+              </div>
+              <h2 className="mt-5 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
+                GSTR-2B Reconciler
+              </h2>
+              <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
+                Books vs GSTR-2B matching — exact, fuzzy, and missing — with ITC
+                at risk before you file GSTR-3B.
+              </p>
+              <Link
+                href={GSTR_2B_PRODUCT_PATH}
+                className="mt-4 inline-block text-sm font-semibold text-zinc-900 underline-offset-4 hover:underline dark:text-zinc-50"
+              >
+                Learn about GSTR-2B →
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      {/* Other products — MTH */}
+      <section className="border-t border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
+        <div className="mx-auto max-w-6xl px-6 py-20">
+          <p className="text-center text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+            Other products
+          </p>
+          <ul className="mx-auto mt-10 grid max-w-4xl gap-10 sm:grid-cols-2">
+            <li>
+              <MTHLogo size={72} />
+              <h2 className="mt-5 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
+                Main Theek Hoon
+              </h2>
+              <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
+                A simple daily check-in app for seniors and people living alone.
+                Privacy-first, no GPS tracking—peace of mind for you and your
+                family.
+              </p>
+              <Link
+                href={MTH_PRODUCT_PATH}
+                className="mt-4 inline-block text-sm font-semibold text-zinc-900 underline-offset-4 hover:underline dark:text-zinc-50"
+              >
+                Learn about MTH →
               </Link>
             </li>
           </ul>

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { GSTR_2B_PRODUCT_PATH } from "@/lib/gstr-2b/constants";
 import { MTH_PRODUCT_PATH } from "@/lib/mth/constants";
 import { PAY_CLOCK_PRODUCT_PATH } from "@/lib/pay-clock/constants";
 import { seoPages } from "@/lib/mth/seo-pages";
@@ -16,13 +17,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${SITE_URL}${MTH_PRODUCT_PATH}`,
+      url: `${SITE_URL}${PAY_CLOCK_PRODUCT_PATH}`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}${PAY_CLOCK_PRODUCT_PATH}`,
+      url: `${SITE_URL}${GSTR_2B_PRODUCT_PATH}`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}${MTH_PRODUCT_PATH}`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,

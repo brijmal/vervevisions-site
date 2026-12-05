@@ -1,12 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { MTH_PRODUCT_PATH } from "@/lib/mth/constants";
+import { GSTR_2B_PRODUCT_PATH } from "@/lib/gstr-2b/constants";
 import { PAY_CLOCK_PRODUCT_PATH } from "@/lib/pay-clock/constants";
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: MTH_PRODUCT_PATH, label: "MTH" },
   { href: PAY_CLOCK_PRODUCT_PATH, label: "Pay Clock" },
+  { href: GSTR_2B_PRODUCT_PATH, label: "GSTR-2B" },
   { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
