@@ -13,7 +13,7 @@ export const teamMembers: TeamMember[] = [
     role: "Founder",
     qualification: "Masters in Product Design",
     brief:
-      "17 years of industry experience. Has executed projects from concept to final product and market release. Brings a sharp eye for detail and usability, testing every flow the way a first-time user would, and turns customer conversations into clear product and pricing decisions.",
+      "17 years of industry experience, taking projects from concept to final product and market release, with a sharp eye for detail and usability.",
     roleAtVerveVisions:
       "Product planning, ideation, end-to-end execution, user research and user experience, marketing and sales.",
     photo: "/team/brijesh-kumar-malekopmath.jpg",
