@@ -14,18 +14,18 @@ export default function TeamProfiles() {
         {teamMembers.map((member) => (
           <li
             key={member.name}
-            className="overflow-hidden rounded-2xl border border-zinc-200 bg-white dark:border-zinc-700 dark:bg-zinc-900"
+            className="rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-700 dark:bg-zinc-900"
           >
-            <div className="relative aspect-[3/4] w-full bg-zinc-100 dark:bg-zinc-800">
+            <div className="relative aspect-[3/4] w-44 overflow-hidden rounded-2xl bg-zinc-100 dark:bg-zinc-800">
               <Image
                 src={member.photo}
                 alt={member.name}
                 fill
-                sizes="(min-width: 640px) 50vw, 100vw"
+                sizes="176px"
                 className="object-cover object-top"
               />
             </div>
-            <div className="p-6">
+            <div className="mt-5">
               <h3 className="text-xl font-semibold text-zinc-900 dark:text-zinc-50">
                 {member.name}
               </h3>

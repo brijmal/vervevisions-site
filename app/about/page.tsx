@@ -5,8 +5,11 @@ import TeamProfiles from "@/app/components/TeamProfiles";
 export const metadata: Metadata = {
   title: "About | Verve Visions",
   description:
-    "Learn about Verve Visions and our mission to create technology that enriches people's lives.",
+    "Verve Visions builds practical tools for Indian businesses, CAs, and families — including MSME Pay Clock, GSTR-2B Reconciler, and Main Theek Hoon.",
 };
+
+const productLinkClass =
+  "font-semibold text-zinc-800 underline-offset-2 hover:underline dark:text-zinc-200";
 
 export default function About() {
   return (
@@ -22,20 +25,42 @@ export default function About() {
 
           <div className="mt-12 space-y-8 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
             <p>
-              That mission drives everything we do. We believe technology should
-              serve people—not the other way around. Every product we build is
-              designed with real users in mind, solving real problems and
-              creating moments of clarity, connection, or joy.
+              Verve Visions builds practical tools for Indian businesses, CAs,
+              and families: paying MSME suppliers on time, matching GST books
+              before you file, and a simple daily check-in for people living
+              alone.
             </p>
             <p>
-              Whether we’re crafting a mobile app, a web platform, or something
-              entirely new, we focus on quality, usability, and impact. Our goal
-              is to leave every project better than we found it and every user
-              better off for having used what we built.
+              <Link href="/msme-pay-clock" className={productLinkClass}>
+                MSME Pay Clock
+              </Link>{" "}
+              helps Indian businesses pay MSME suppliers within the MSMED
+              15/45-day window, with deadline alerts, a GRN-to-payment approval
+              workflow up to CFO or CEO, WhatsApp-based working, and a clear
+              view of Section 37(2)(g) (earlier 43B(h)) exposure. Paying small
+              suppliers on time helps keep MSMEs — and the millions they employ
+              — going.
             </p>
             <p>
-              We’d love to hear about your vision. If you have an idea that could
-              enrich someone’s life, we’re here to help you bring it to life.
+              <Link href="/gstr-2b" className={productLinkClass}>
+                GSTR-2B Reconciler
+              </Link>{" "}
+              is a books-versus-GSTR-2B matching aid for CAs, showing ITC at
+              risk before GSTR-3B. It is not a filing tool. The aim is cleaner
+              compliance for small firms.
+            </p>
+            <p>
+              <Link
+                href="/products/main-theek-hoon"
+                className={productLinkClass}
+              >
+                Main Theek Hoon
+              </Link>{" "}
+              is a privacy-first daily check-in app for seniors and people
+              living alone. You confirm you&apos;re okay with one tap; if a
+              check-in is missed, trusted contacts can be alerted by SMS. There
+              is no GPS tracking. It is a quiet way to help people feel safe,
+              and to give their families peace of mind.
             </p>
           </div>
         </div>
