@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import TeamProfiles from "@/app/components/TeamProfiles";
 
 export const metadata: Metadata = {
   title: "About | Verve Visions",
@@ -37,15 +38,19 @@ export default function About() {
               enrich someone’s life, we’re here to help you bring it to life.
             </p>
           </div>
+        </div>
 
-          <div className="mt-16">
-            <Link
-              href="/contact"
-              className="inline-block rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
-            >
-              Get in touch
-            </Link>
-          </div>
+        <div className="mx-auto mt-4 max-w-4xl">
+          <TeamProfiles />
+        </div>
+
+        <div className="mx-auto mt-16 max-w-3xl">
+          <Link
+            href="/contact"
+            className="inline-block rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
+          >
+            Get in touch
+          </Link>
         </div>
       </div>
     </div>
